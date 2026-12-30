@@ -1,0 +1,23 @@
+[
+    {
+        "title": "python basic qusetion",
+        "questions": [
+            {
+                "question": "which one is the python datatype",
+                "options": [
+                    "int",
+                    "for"
+                ],
+                "answer": 1
+            },
+            {
+                "question": "which one is the python operators",
+                "options": [
+                    "arthimetic",
+                    "class"
+                ],
+                "answer": 1
+            }
+        ]
+    }
+]
